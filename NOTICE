@@ -1,0 +1,35 @@
+Japan Tea-Growing Regions Geographic Dataset (19 Prefectures) — v1.0.0
+
+Source Data & Attribution Notice (Japan Public Data License 1.0 / CC BY 4.0):
+
+1. Ministry of Agriculture, Forestry and Fisheries of Japan (MAFF) — Crop Statistics (作物統計)
+   Annual aracha (crude tea) production, first-flush output, plucked area, and cultivated
+   tea field area tables published via e-Stat and MAFF regional offices are licensed under
+   Japan's Public Data License 1.0 (PDL 1.0), which is compatible with Creative Commons
+   Attribution 4.0 International (CC BY 4.0):
+   - Japan Public Data License 1.0 (Digital Agency):
+     https://www.digital.go.jp/resources/open_data/public_data_license_v1.0
+   - MAFF Crop Statistics (Tea):
+     https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/index.html
+   - Official Statistics of Japan (e-Stat):
+     https://www.e-stat.go.jp/
+
+2. Japan Tea Growers' Federation (全国茶生産団体連合会) & Prefectural Agricultural Surveys
+   Regional tea-style breakdowns (sencha, kabusecha, tencha, gyokuro, bancha, kamairicha)
+   and prefectural harvest windows reference published surveys by the Japan Tea Growers'
+   Federation and prefectural/municipal offices (including Shizuoka, Kagoshima, Kyoto,
+   Mie, Miyazaki, Fukuoka, Nara, Saitama, Saga, Aichi, Shiga, Kumamoto, Ishikawa,
+   Tokushima, Kochi, Toyama, Okinawa, Niigata, and Ibaraki). Per-prefecture source URLs
+   are preserved in data/japan-tea-prefectures.geojson and data/japan-tea-prefectures.json.
+
+3. Agency for Cultural Affairs (Bunkacho) & Japan Heritage / FAO GIAHS Citations
+   Cultural property designations (Tokushima Awa bancha, Kochi Goishicha) and heritage
+   designations (Uji Japan Heritage; Shizuoka chagusaba and Takachihogo-Shiibayama FAO GIAHS)
+   are cited from official public records listed in per-prefecture source metadata.
+
+4. Compiled, verified, structured, and mapped by Prefectures Tea:
+   https://www.prefecturestea.com/japanese-tea-map
+
+This compilation and its accompanying GeoJSON, CSV, JSON, PNG map, and PDF atlas card are
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSE for the full legal text.

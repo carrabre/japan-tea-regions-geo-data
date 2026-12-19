@@ -1,0 +1,1119 @@
+{
+  "type": "FeatureCollection",
+  "name": "japan_tea_prefectures",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "shizuoka-tea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.3828,
+          34.9756
+        ]
+      },
+      "properties": {
+        "slug": "shizuoka-tea",
+        "prefecture": "Shizuoka",
+        "prefecture_ja": "静岡",
+        "prefecture_display": "Shizuoka",
+        "kanji_note": "静岡県 · 静岡茶",
+        "guide_label": "Shizuoka tea",
+        "title": "Shizuoka Tea Guide to Sencha, Fukamushi and Mountain Teas",
+        "island": "Honshu",
+        "region": "Tokai / Chubu",
+        "tea_hub": "Makinohara, Kawane & Honyama",
+        "url": "https://www.prefecturestea.com/japanese-tea/shizuoka-tea",
+        "main_areas": "Makinohara, Kawane, Honyama and other districts across the prefecture.",
+        "signature_tea": "Sencha & Fukamushi Sencha",
+        "styles": [
+          "Sencha",
+          "Fukamushi sencha",
+          "Kawane-cha",
+          "Honyama-cha",
+          "Matcha and tencha"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Tsuyuhikari",
+          "Kanayamidori",
+          "Okumidori",
+          "Okuyutaka"
+        ],
+        "elevation_note": null,
+        "harvest_timing": null,
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 24100,
+        "maff_first_flush_tonnes": 8120,
+        "maff_plucked_area_ha": 10500,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 11600,
+        "last_maff_note": "Shizuoka led Japan with 11,100 hectares of tea fields in MAFF’s preliminary July 2026 survey.",
+        "svg_x": 416,
+        "svg_y": 456,
+        "source_urls": [
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+          "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/menseki/pdf/menseki_tya_26.pdf",
+          "https://www.pref.shizuoka.jp/sangyoshigoto/nogyo/1040633/index.html",
+          "https://www.pref.shizuoka.jp/sangyoshigoto/nogyo/1040633/1068068/index.html",
+          "https://www.o-cha.net/english/teacha/distribution/teaproduction.html",
+          "https://www.o-cha.net/english/teacha/history/area.html",
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/kagoshima_tea.html",
+          "https://smallfarms.oregonstate.edu/farmer-breeder-who-shaped-flavor-japanese-tea-hikosaburo-sugiyama",
+          "https://gjtea.org/japanese-tea-marathon/shizuoka/",
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3",
+          "https://www.pref.saitama.lg.jp/b0914/chahinsyu.html",
+          "https://chamart.jp/en/archives/learn_japan/shizuoka_westandmakinohara",
+          "https://chagusaba.jp/english/02/index.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kagoshima-tea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.5571,
+          31.5966
+        ]
+      },
+      "properties": {
+        "slug": "kagoshima-tea",
+        "prefecture": "Kagoshima",
+        "prefecture_ja": "鹿児島",
+        "prefecture_display": "Kagoshima",
+        "kanji_note": "鹿児島県 · 鹿児島茶・知覧茶",
+        "guide_label": "Kagoshima tea",
+        "title": "Kagoshima Tea: Early Shincha and Chiran Sencha",
+        "island": "Kyushu",
+        "region": "Southern Kyushu",
+        "tea_hub": "Chiran & Tanegashima",
+        "url": "https://www.prefecturestea.com/japanese-tea/kagoshima-tea",
+        "main_areas": "Growing areas stretch from Tanegashima in the south to the cooler north and the mountains. Chiran in Minamikyushu is the best-known name.",
+        "signature_tea": "Early Shincha, Fukamushi Sencha & Tencha",
+        "styles": [
+          "Sencha / fukamushi sencha",
+          "Shincha (hashiri shincha)",
+          "Kabusecha",
+          "Chiran tea",
+          "Tencha / matcha"
+        ],
+        "cultivars": [
+          "Yutakamidori",
+          "Saemidori",
+          "Asatsuyu",
+          "Seimei",
+          "Kirari 31"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "'Hashiri shincha' from Tanegashima island starts shipping in late March.",
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 30000,
+        "maff_first_flush_tonnes": 8440,
+        "maff_plucked_area_ha": 7670,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 8040,
+        "last_maff_note": "Kagoshima led Japan in annual aracha production in both 2024 and 2025.",
+        "svg_x": 116,
+        "svg_y": 636,
+        "source_urls": [
+          "https://www.city.minamikyushu.lg.jp/chirancha/about/chiranchatoha/8110.html",
+          "https://www.city.minamikyushu.lg.jp/chirancha/about/chiranchatoha/6760.html",
+          "https://www.pref.kagoshima.jp/ag06/sangyo-rodo/nogyo/nosanbutu/tya/13.html",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.pref.kagoshima.jp/kids/sangyou/shokusangyou.html",
+          "https://www.customs.go.jp/nagasaki/toukei/R07.09_tokusyu.pdf",
+          "https://www.bcnretail.com/market/detail/20250303_497341.html",
+          "https://www.pref.kagoshima.jp/ag06/ochamap.html",
+          "https://www.pref.kagoshima.jp/kohokocho/kouhoushi/kohosi/gurakago/r3/documents/98127_20220331171826-1.pdf",
+          "https://www.pref.kagoshima.jp/chiji/ugoki/2405/240507.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uji-tea-kyoto",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.7997,
+          34.8843
+        ]
+      },
+      "properties": {
+        "slug": "uji-tea-kyoto",
+        "prefecture": "Kyoto",
+        "prefecture_ja": "京都",
+        "prefecture_display": "Kyoto (Uji)",
+        "kanji_note": "京都府 · 宇治茶",
+        "guide_label": "Uji tea (Kyoto)",
+        "title": "Uji Tea: Kyoto's Historic Matcha and Gyokuro Region",
+        "island": "Honshu",
+        "region": "Kansai",
+        "tea_hub": "Uji, Wazuka & Ujitawara",
+        "url": "https://www.prefecturestea.com/japanese-tea/uji-tea-kyoto",
+        "main_areas": "Southern Kyoto Prefecture, including Uji, Ujitawara and Wazuka",
+        "signature_tea": "Matcha (Tencha), Gyokuro & Sencha",
+        "styles": [
+          "Matcha (tencha)",
+          "Gyokuro",
+          "Sencha",
+          "Hojicha"
+        ],
+        "cultivars": [
+          "Samidori",
+          "Gokou",
+          "Asahi",
+          "Uji Hikari",
+          "Narino"
+        ],
+        "elevation_note": null,
+        "harvest_timing": null,
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 2280,
+        "maff_first_flush_tonnes": 1070,
+        "maff_plucked_area_ha": 1310,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 1510,
+        "last_maff_note": "MAFF 2025 survey: 2,280 t crude tea (aracha), 1,070 t first flush, 1,310 ha plucked; 1,510 ha cultivated area.",
+        "svg_x": 304,
+        "svg_y": 452,
+        "source_urls": [
+          "https://ujicha.or.jp/knowledge/qa/",
+          "https://www.pref.kyoto.jp/nosan/documents/r7chachosa2.pdf#page=6",
+          "https://www.town.wazuka.lg.jp/material/files/group/3/guide.pdf#page=2",
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html",
+          "https://www.mlit.go.jp/tagengo-db/common/001926413.docx",
+          "https://www.japantimes.co.jp/life/2020/08/08/food/kiroku-tea-garden-wazuka",
+          "https://www.gov-online.go.jp/video/cao/dl/public_html/gov/pdf/hlj/20150901/28-31.pdf"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yame-tea-fukuoka",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.5576,
+          33.2119
+        ]
+      },
+      "properties": {
+        "slug": "yame-tea-fukuoka",
+        "prefecture": "Fukuoka",
+        "prefecture_ja": "福岡",
+        "prefecture_display": "Fukuoka",
+        "kanji_note": "福岡県 · 八女茶",
+        "guide_label": "Yame tea (Fukuoka)",
+        "title": "Yame Tea: Fukuoka's Gyokuro and Sencha Region",
+        "island": "Kyushu",
+        "region": "Northern Kyushu",
+        "tea_hub": "Yame, Hoshino & Kurogi",
+        "url": "https://www.prefecturestea.com/japanese-tea/yame-tea-fukuoka",
+        "main_areas": "Yame City and the surrounding Yame district in southern Fukuoka, including the hilly Hoshino and Kurogi areas",
+        "signature_tea": "Straw-Shaded Hon-Gyokuro & Rich Sencha",
+        "styles": [
+          "Gyokuro",
+          "Sencha",
+          "Kabusecha",
+          "Matcha / tencha",
+          "Hojicha"
+        ],
+        "cultivars": [
+          "Gokou",
+          "Saemidori",
+          "Yabukita",
+          "Okumidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "First flush (shincha) is picked in spring, generally from April into May",
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 1850,
+        "maff_first_flush_tonnes": 849,
+        "maff_plucked_area_ha": 1390,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 1450,
+        "last_maff_note": "MAFF 2025 survey: 1,850 t crude tea (aracha), 849 t first flush, 1,390 ha plucked; 1,450 ha cultivated area.",
+        "svg_x": 132,
+        "svg_y": 530,
+        "source_urls": [
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3",
+          "https://fukuoka-yamecha.jp/?p=1550",
+          "https://www.jpo.go.jp/system/trademark/gaiyo/chidan/shoukai/ichiran/6266776.html",
+          "https://www.jpo.go.jp/system/trademark/gaiyo/chidan/shoukai/ichiran/6226519.html",
+          "https://www.maff.go.jp/e/policies/intel/gi_act/register/s5.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "miyazaki-tea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.42,
+          32.15
+        ]
+      },
+      "properties": {
+        "slug": "miyazaki-tea",
+        "prefecture": "Miyazaki",
+        "prefecture_ja": "宮崎",
+        "prefecture_display": "Miyazaki",
+        "kanji_note": "宮崎県 · 宮崎茶・釜炒り茶",
+        "guide_label": "Miyazaki tea",
+        "title": "Miyazaki Tea: Sencha and Pan-Fired Kamairicha",
+        "island": "Kyushu",
+        "region": "Southeastern Kyushu",
+        "tea_hub": "Gokase & Takachiho",
+        "url": "https://www.prefecturestea.com/japanese-tea/miyazaki-tea",
+        "main_areas": "Nishiusuki District in the mountainous north, including Gokase and Takachiho",
+        "signature_tea": "Pan-Fired Kamairicha & Coastal Sencha",
+        "styles": [
+          "Kamairicha",
+          "Sencha",
+          "Tencha",
+          "Oolong and black tea",
+          "Takachiho cultivar"
+        ],
+        "cultivars": [
+          "Minekaori",
+          "Takachiho",
+          "Yabukita",
+          "Sakimidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": null,
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 2880,
+        "maff_first_flush_tonnes": 817,
+        "maff_plucked_area_ha": 950,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 1110,
+        "last_maff_note": "Fourth in Japan for crude tea in 2025, with 2,880 tonnes from 950 hectares of picked fields (MAFF)",
+        "svg_x": 150,
+        "svg_y": 604,
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/en/H30-01363.html",
+          "https://artsandculture.google.com/story/vgXhjux0LnfnIA",
+          "https://chamart.jp/en/archives/learn_heritage/japan_takachihosibayama",
+          "https://www.sunday.de/en/miyazaki-sabo/",
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419574&fileKind=0",
+          "https://www.maff.go.jp/kyusyu/miyazaki/attach/pdf/2026_bunseki-20.pdf",
+          "https://hinatamafin.pref.miyazaki.lg.jp/material/files/group/8/cha-houshin.pdf",
+          "https://hinatamafin.pref.miyazaki.lg.jp/material/files/group/8/cha-gaiyou.pdf",
+          "https://www.pref.miyazaki.lg.jp/documents/85359/85359_20240226125744-1.pdf",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm",
+          "https://www.maff.go.jp/j/nousin/kantai/giahs_3_080.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ise-tea-mie",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.5086,
+          34.7303
+        ]
+      },
+      "properties": {
+        "slug": "ise-tea-mie",
+        "prefecture": "Mie",
+        "prefecture_ja": "三重",
+        "prefecture_display": "Mie",
+        "kanji_note": "三重県 · 伊勢茶",
+        "guide_label": "Ise tea (Mie)",
+        "title": "Ise Tea (Mie): Japan's Kabusecha Heartland",
+        "island": "Honshu",
+        "region": "Tokai / Kansai",
+        "tea_hub": "Hokusei (Suzuka) & Chunansei",
+        "url": "https://www.prefecturestea.com/japanese-tea/ise-tea-mie",
+        "main_areas": "Hokusei (north): Yokkaichi, Suzuka, Kameyama and Inabe, at the foot of the Suzuka mountains. This area is known for kabusecha. | Chunansei (central-south): Matsusaka, Watarai, Odai, Tsu and Taki. This area is known for fukamushi (deep-steamed) sencha.",
+        "signature_tea": "Kabusecha & Fukamushi Sencha",
+        "styles": [
+          "Kabusecha",
+          "Fukamushi sencha",
+          "Sencha",
+          "Gyokuro and other long-shaded teas",
+          "Bancha"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Sayamakaori",
+          "Okumidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "First flush from late April to mid-May, second flush from late June to early July. Mie Prefecture calls itself a late-picking region by national standards.",
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 4860,
+        "maff_first_flush_tonnes": 1940,
+        "maff_plucked_area_ha": 2280,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 2580,
+        "last_maff_note": "Third in Japan for crude tea in 2025, with 4,860 tonnes from 2,280 hectares of picked fields, behind Kagoshima and Shizuoka. Mie also ranked first for both kabusecha and gyokuro (MAFF).",
+        "svg_x": 348,
+        "svg_y": 494,
+        "source_urls": [
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3",
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/ise_tya.html",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/m0112200039.htm",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/m0112200122_00001.htm",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.maff.go.jp/tokai/seisan/engei/tea/attach/pdf/index-3.pdf",
+          "https://ujicha.or.jp/knowledge/qa/"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yamato-tea-nara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.8048,
+          34.6851
+        ]
+      },
+      "properties": {
+        "slug": "yamato-tea-nara",
+        "prefecture": "Nara",
+        "prefecture_ja": "奈良",
+        "prefecture_display": "Nara",
+        "kanji_note": "奈良県 · 大和茶",
+        "guide_label": "Yamato tea (Nara)",
+        "title": "Yamato Tea (Nara): Highland Green Tea, History & Styles",
+        "island": "Honshu",
+        "region": "Kansai",
+        "tea_hub": "Yamazoe, Uda & Tsukigase",
+        "url": "https://www.prefecturestea.com/japanese-tea/yamato-tea-nara",
+        "main_areas": "Mainly Nara City and Yamazoe Village, with more in Uda City, Oyodo Town and Higashiyoshino Village",
+        "signature_tea": "Highland Sencha, Kabusecha & Wakocha",
+        "styles": [
+          "Sencha",
+          "Kabusecha",
+          "Tencha",
+          "Bancha",
+          "Japanese black tea (wakocha)"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Okumidori",
+          "Benihikari",
+          "Zairai"
+        ],
+        "elevation_note": "About 200-500 m above sea level, in the Yamato highlands",
+        "harvest_timing": "The first highland harvest comes about a month later than in other regions, and a second crop is picked in July",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 1490,
+        "maff_first_flush_tonnes": 950,
+        "maff_plucked_area_ha": 585,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 654,
+        "last_maff_note": "1,490 t of crude tea from 654 ha of tea fields in 2020. MAFF's annual survey has not covered Nara since then",
+        "svg_x": 310,
+        "svg_y": 492,
+        "source_urls": [
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/yamato_tea.html",
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/yamatocha.html",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm",
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=4",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.pref.nara.lg.jp/documents/19376/r8narakennonousanbutu.pdf",
+          "https://www.maff.go.jp/kinki/tiiki/nara/photo/photo_2024/report_20240501.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sayama-tea-saitama",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3911,
+          35.8358
+        ]
+      },
+      "properties": {
+        "slug": "sayama-tea-saitama",
+        "prefecture": "Saitama",
+        "prefecture_ja": "埼玉",
+        "prefecture_display": "Saitama",
+        "kanji_note": "埼玉県 · 狭山茶",
+        "guide_label": "Sayama tea (Saitama)",
+        "title": "Sayama Tea: Saitama's Northern Green Tea Region",
+        "island": "Honshu",
+        "region": "Kanto",
+        "tea_hub": "Iruma, Tokorozawa & Sayama Hills",
+        "url": "https://www.prefecturestea.com/japanese-tea/sayama-tea-saitama",
+        "main_areas": "Southwestern Saitama, centered on the Sayama Hills in Iruma, Tokorozawa and Sayama cities. The name also covers tea from other parts of Saitama and neighboring western Tokyo",
+        "signature_tea": "Sayama-bi Fired Full-Bodied Sencha",
+        "styles": [
+          "Sencha",
+          "Fukamushi sencha",
+          "Bancha",
+          "Hojicha",
+          "Kocha (Japanese black tea)"
+        ],
+        "cultivars": [
+          "Sayamakaori",
+          "Yabukita",
+          "Okumidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Shincha picking starts in May. In 2025 the first picking gave 460 tonnes, half the year's crop",
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 921,
+        "maff_first_flush_tonnes": 460,
+        "maff_plucked_area_ha": 550,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 690,
+        "last_maff_note": "921 tonnes of crude tea in 2025 from 550 hectares of picked fields (MAFF), down from more than 3,000 tonnes in 1975",
+        "svg_x": 452,
+        "svg_y": 408,
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sayama_tea",
+          "https://gjtea.org/japanese-tea-marathon/saitama/",
+          "https://yamamotoyama.co.jp/en/blogs/column/reading054",
+          "https://www.jstage.jst.go.jp/article/cha1953/1972/37/1972_37_12/_article/-char/en",
+          "https://www.pref.saitama.lg.jp/saitama-wassyoi/know/en03.html",
+          "https://www.pref.saitama.lg.jp/b0914/chahinsyu.html",
+          "https://saichakyo.com/sayama-main.php",
+          "https://saichakyo.com/sayama-history.php",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm",
+          "https://www.city.iruma.saitama.jp/material/files/group/22/joureihurigananasi.pdf",
+          "https://www.city.iruma.saitama.jp/material/files/group/86/irumayukarinojinbutu.pdf"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ureshino-tea-saga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.9922,
+          33.0956
+        ]
+      },
+      "properties": {
+        "slug": "ureshino-tea-saga",
+        "prefecture": "Saga",
+        "prefecture_ja": "佐賀",
+        "prefecture_display": "Saga (Ureshino)",
+        "kanji_note": "佐賀県 · 嬉野茶",
+        "guide_label": "Ureshino tea (Saga)",
+        "title": "Ureshino Tea: Saga's Tamaryokucha and Kamairicha Region",
+        "island": "Kyushu",
+        "region": "Northwestern Kyushu",
+        "tea_hub": "Ureshino & Shiota River Basin",
+        "url": "https://www.prefecturestea.com/japanese-tea/ureshino-tea-saga",
+        "main_areas": "Ureshino City and the surrounding Shiota River valleys in southwestern Saga Prefecture",
+        "signature_tea": "Curled Tamaryokucha (Guricha) & Kamairicha",
+        "styles": [
+          "Mushisei Tamaryokucha (Guricha)",
+          "Kamairicha",
+          "Sencha",
+          "Kabusecha",
+          "Wakocha (Japanese Black Tea)"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Saemidori",
+          "Okumidori",
+          "Sakimidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Spring; Ureshino's first harvest traditionally peaks in early May",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 1140,
+        "maff_first_flush_tonnes": 533,
+        "maff_plucked_area_ha": 635,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 705,
+        "last_maff_note": "MAFF 2020 survey: 1,140 t crude tea (aracha), 533 t first flush, 635 ha plucked; 705 ha cultivated area.",
+        "svg_x": 92,
+        "svg_y": 540,
+        "source_urls": [
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01973.html",
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01978.html",
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01979.html",
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01972.html",
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01975.html",
+          "https://www.qsr.mlit.go.jp/suishin/story2019/english/02_2.html",
+          "https://gjtea.org/japanese-tea-marathon/saga/",
+          "https://en.wikipedia.org/wiki/Ureshino,_Saga"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nishio-tea-aichi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.0619,
+          34.8619
+        ]
+      },
+      "properties": {
+        "slug": "nishio-tea-aichi",
+        "prefecture": "Aichi",
+        "prefecture_ja": "愛知",
+        "prefecture_display": "Aichi (Nishio)",
+        "kanji_note": "愛知県 · 西尾の抹茶",
+        "guide_label": "Nishio matcha (Aichi)",
+        "title": "Nishio Matcha vs Uji: Origins, Labels and Taste",
+        "island": "Honshu",
+        "region": "Tokai / Chubu",
+        "tea_hub": "Nishio & Anjo (Yahagi River)",
+        "url": "https://www.prefecturestea.com/japanese-tea/nishio-tea-aichi",
+        "main_areas": "Nishio City and neighboring Anjo. Nishio has about 200 hectares of tea gardens, about 100 of them in the Inariyama hills on the left bank of the Yahagi River",
+        "signature_tea": "Stone-Milled Matcha & Trellis-Shaded Tencha",
+        "styles": [
+          "Stone-milled matcha",
+          "Tencha (unmilled leaf)",
+          "Tencha as food"
+        ],
+        "cultivars": [
+          "Samidori",
+          "Okumidori",
+          "Yabukita"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Shaded spring tencha is picked in May. Local schoolchildren help hand-pick from early to late May",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 744,
+        "maff_first_flush_tonnes": 454,
+        "maff_plucked_area_ha": 425,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 500,
+        "last_maff_note": "744 tonnes in MAFF's 2020 national survey, 61% of it from the first picking. Aichi is not in MAFF's annual survey of main producing prefectures, so 2020 is the latest official count",
+        "svg_x": 378,
+        "svg_y": 466,
+        "source_urls": [
+          "https://nishiomatcha.jp/about.html",
+          "https://nishiomatcha.jp/union.html",
+          "https://www.maff.go.jp/j/shokusan/gi_act/register/0027_elimination/index.html",
+          "https://www.city.nishio.aichi.jp/sportskanko/kanko/1005620/1001475/1002604.html",
+          "https://www.maff.go.jp/tokai/seisan/engei/tea/attach/pdf/index-3.pdf",
+          "https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0",
+          "https://www.bunka.go.jp/seisaku/bunkazai/joseishien/syokubunka_story/93910610.html",
+          "https://www.soumu.go.jp/gapei/hensen_aichi.html",
+          "https://ujicha.or.jp/knowledge/qa/"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asamiya-tea-shiga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.0772,
+          34.9189
+        ]
+      },
+      "properties": {
+        "slug": "asamiya-tea-shiga",
+        "prefecture": "Shiga",
+        "prefecture_ja": "滋賀",
+        "prefecture_display": "Shiga (Asamiya)",
+        "kanji_note": "滋賀県 · 朝宮茶",
+        "guide_label": "Asamiya tea (Shiga)",
+        "title": "Asamiya Tea: Shiga's Historic Mountain Mist Green Tea",
+        "island": "Honshu",
+        "region": "Kansai",
+        "tea_hub": "Asamiya (Shigaraki, Koka City)",
+        "url": "https://www.prefecturestea.com/japanese-tea/asamiya-tea-shiga",
+        "main_areas": "Asamiya district in Shigaraki-cho, Koka City, southern Shiga Prefecture (part of Omi-cha)",
+        "signature_tea": "Aromatic Mountain Sencha & Omi-cha",
+        "styles": [
+          "Asamiya Mountain Sencha",
+          "Kabusecha",
+          "Tencha & Matcha",
+          "Omi Bancha & Hojicha"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Okumidori",
+          "Zairai"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Around mid-May for first-flush sencha, later than lowland areas",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 549,
+        "maff_first_flush_tonnes": 218,
+        "maff_plucked_area_ha": 339,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 545,
+        "last_maff_note": "MAFF 2020 survey: 549 t crude tea (aracha), 218 t first flush, 339 ha plucked; 545 ha cultivated area.",
+        "svg_x": 334,
+        "svg_y": 434,
+        "source_urls": [
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/uzi_tea.html",
+          "https://gjtea.org/japanese-tea-marathon/shiga/",
+          "https://www.pref.shiga.lg.jp/kensei/koho/e-shinbun/oshirase/index.html",
+          "https://www.biwako-visitors.jp/",
+          "https://www.o-cha.net/english/teacha/history/area.html"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kumamoto-tea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.7079,
+          32.8031
+        ]
+      },
+      "properties": {
+        "slug": "kumamoto-tea",
+        "prefecture": "Kumamoto",
+        "prefecture_ja": "熊本",
+        "prefecture_display": "Kumamoto",
+        "kanji_note": "熊本県 · 熊本茶・水俣和紅茶",
+        "guide_label": "Kumamoto tea",
+        "title": "Kumamoto Tea: Mountain Tamaryokucha & Minamata Wakocha",
+        "island": "Kyushu",
+        "region": "Central Kyushu",
+        "tea_hub": "Hitoyoshi-Kuma, Yabe & Minamata",
+        "url": "https://www.prefecturestea.com/japanese-tea/kumamoto-tea",
+        "main_areas": "Hitoyoshi-Kuma basin, Yabe/Yamato highlands, Minamata and Ashikita hills, and northern Kikuchi/Yamaga",
+        "signature_tea": "Tamaryokucha, Kamairicha & Organic Wakocha",
+        "styles": [
+          "Mushisei Tamaryokucha",
+          "Kamairicha",
+          "Minamata & Ashikita Wakocha",
+          "Sencha"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Okumidori",
+          "Minekaori",
+          "Benifuuki"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Spring; timing varies by area and year",
+        "maff_latest_year": 2025,
+        "maff_aracha_tonnes": 1140,
+        "maff_first_flush_tonnes": 501,
+        "maff_plucked_area_ha": 755,
+        "maff_cultivated_area_year": 2025,
+        "maff_cultivated_area_ha": 908,
+        "last_maff_note": "Seventh in annual aracha output among surveyed prefectures in 2023, 2024 and 2025, with 1,320, 1,200 and 1,140 tonnes respectively.",
+        "svg_x": 124,
+        "svg_y": 574,
+        "source_urls": [
+          "https://gjtea.org/japanese-tea-marathon/kumamoto/",
+          "https://www.pref.kumamoto.jp/",
+          "https://kumamoto.guide/en/",
+          "https://www.o-cha.net/english/teacha/varieties/japanesetea.html",
+          "https://www.o-cha.net/english/teacha/distribution/teaproduction.html",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.maff.go.jp/j/seisan/tokusan/cha/attach/pdf/ocha-201.pdf#page=3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kaga-bocha-ishikawa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.6562,
+          36.5613
+        ]
+      },
+      "properties": {
+        "slug": "kaga-bocha-ishikawa",
+        "prefecture": "Ishikawa",
+        "prefecture_ja": "石川",
+        "prefecture_display": "Ishikawa (Kaga)",
+        "kanji_note": "石川県 · 加賀棒茶",
+        "guide_label": "Kaga bocha (Ishikawa)",
+        "title": "Kaga Bocha: Ishikawa's Roasted Stem Hojicha Heritage",
+        "island": "Honshu",
+        "region": "Hokuriku",
+        "tea_hub": "Kanazawa & Kaga",
+        "url": "https://www.prefecturestea.com/japanese-tea/kaga-bocha-ishikawa",
+        "main_areas": "Ishikawa Prefecture, including Kanazawa",
+        "signature_tea": "Kaga Bocha (Roasted Stem Hojicha)",
+        "styles": [
+          "Light roast (浅炒り)",
+          "Medium roast (中炒り)",
+          "Dark roast (深焙じ)",
+          "Sand-roasted bocha",
+          "Far-infrared roasted bocha"
+        ],
+        "cultivars": [
+          "Yabukita"
+        ],
+        "elevation_note": null,
+        "harvest_timing": null,
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 1,
+        "maff_first_flush_tonnes": 1,
+        "maff_plucked_area_ha": 4,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 4,
+        "last_maff_note": "4 hectares and about 1 tonne of crude tea in MAFF's 2020 nationwide survey",
+        "svg_x": 344,
+        "svg_y": 382,
+        "source_urls": [
+          "https://www.maff.go.jp/e/policies/market/dento_syoku/menu/kaga_bocha.html",
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kaga_botya.html",
+          "https://www.inpit.go.jp/chidan/chidan-card/6219164.html",
+          "https://www.teakumiai-ishikawa.com/",
+          "https://www.teakumiai-ishikawa.com/加賀棒茶とは/",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "awa-bancha-tokushima",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4094,
+          33.8906
+        ]
+      },
+      "properties": {
+        "slug": "awa-bancha-tokushima",
+        "prefecture": "Tokushima",
+        "prefecture_ja": "徳島",
+        "prefecture_display": "Tokushima (Awa bancha)",
+        "kanji_note": "徳島県 · 阿波晩茶",
+        "guide_label": "Awa bancha (Tokushima)",
+        "title": "Awa Bancha (阿波晩茶): Tokushima Lactic-Fermented Tea",
+        "island": "Shikoku",
+        "region": "Eastern Shikoku",
+        "tea_hub": "Kamikatsu & Naka",
+        "url": "https://www.prefecturestea.com/japanese-tea/awa-bancha-tokushima",
+        "main_areas": "Mainly Kamikatsu (Katsuura District) and Naka (Naka District) in Tokushima Prefecture. Minami (Kaifu District) is also covered by the national designation. In recent years it has also been made in Miyoshi, in western Tokushima.",
+        "signature_tea": "Awa Bancha (Lactic-Fermented Tea)",
+        "styles": [
+          "Kamikatsu Awa bancha (Kamikatsu, Katsuura District)",
+          "Aioi bancha (Naka Town)",
+          "Minami Town Awa bancha (Kaifu District)"
+        ],
+        "cultivars": [],
+        "elevation_note": null,
+        "harvest_timing": "Made in July and August, from leaves picked later in the summer rather than from new spring shoots. This is where the name 'ban-cha' (late tea) comes from.",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 118,
+        "maff_first_flush_tonnes": 90,
+        "maff_plucked_area_ha": 188,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 217,
+        "last_maff_note": "MAFF 2020 survey: 118 t crude tea (aracha), 90 t first flush, 188 ha plucked; 217 ha cultivated area.",
+        "svg_x": 260,
+        "svg_y": 522,
+        "source_urls": [
+          "https://online.bunka.go.jp/heritages/detail/541631",
+          "https://online.bunka.go.jp/heritages/detail/392215",
+          "https://www.mlit.go.jp/tagengo-db/en/R2-01836.html",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674441",
+          "https://www.jstage.jst.go.jp/article/jsme2/36/4/36_ME21029/_article",
+          "https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/awa-bancha/",
+          "https://macaro-ni.jp/59986?page=3"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "goishicha-kochi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.6667,
+          33.7667
+        ]
+      },
+      "properties": {
+        "slug": "goishicha-kochi",
+        "prefecture": "Kochi",
+        "prefecture_ja": "高知",
+        "prefecture_display": "Kochi (Goishicha)",
+        "kanji_note": "高知県 · 碁石茶・土佐茶",
+        "guide_label": "Goishicha (Kochi)",
+        "title": "Goishicha (碁石茶): Kochi Twice-Fermented Tea & Simmering",
+        "island": "Shikoku",
+        "region": "Southern Shikoku",
+        "tea_hub": "Otoyo & Upper Yoshino River",
+        "url": "https://www.prefecturestea.com/japanese-tea/goishicha-kochi",
+        "main_areas": "Otoyo town, Kochi Prefecture. According to MAFF, the tea grows in mountain settlements on southeast-facing slopes with the Yoshino River to the south, where fog is common and the hours of sunshine are long.",
+        "signature_tea": "Goishicha (Twice-Fermented Squares) & Tosa-cha",
+        "styles": [
+          "Goishicha (碁石茶)",
+          "Shiwaku chagayu (塩飽茶粥)",
+          "Tosa-cha (土佐茶)"
+        ],
+        "cultivars": [],
+        "elevation_note": null,
+        "harvest_timing": "Leaves are harvested in summer (June to July, according to MAFF), when they are thickest, and are cut together with the branches. Nearly all the leaves are used, not just the young shoots.",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 168,
+        "maff_first_flush_tonnes": 85,
+        "maff_plucked_area_ha": 188,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 269,
+        "last_maff_note": "MAFF 2020 survey: 168 t crude tea (aracha), 85 t first flush, 188 ha plucked; 269 ha cultivated area.",
+        "svg_x": 232,
+        "svg_y": 540,
+        "source_urls": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/goisitya.html",
+          "https://online.bunka.go.jp/heritages/detail/392215",
+          "https://www.jstage.jst.go.jp/article/jafps/45/3/45_119/_article/-char/en",
+          "https://ja.wikipedia.org/wiki/碁石茶",
+          "https://macaro-ni.jp/57200?page=2"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "batabata-cha-toyama",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.5542,
+          36.9478
+        ]
+      },
+      "properties": {
+        "slug": "batabata-cha-toyama",
+        "prefecture": "Toyama",
+        "prefecture_ja": "富山",
+        "prefecture_display": "Toyama (Batabata-cha)",
+        "kanji_note": "富山県 · バタバタ茶",
+        "guide_label": "Batabata-cha (Toyama)",
+        "title": "Batabata-cha: Toyama's Whisked Fermented Tea from Asahi",
+        "island": "Honshu",
+        "region": "Hokuriku",
+        "tea_hub": "Asahi Town (Hirugaya)",
+        "url": "https://www.prefecturestea.com/japanese-tea/batabata-cha-toyama",
+        "main_areas": "Asahi town, Shimoniikawa district, Toyama; the custom is centered on the hamlet of Hirugaya (蛭谷)",
+        "signature_tea": "Batabata-cha (Whisked Post-Fermented Kurocha)",
+        "styles": [
+          "Asahi kurocha (Batabata-cha leaf)",
+          "Batabata-cha (whisked)",
+          "Simmered kurocha (unwhisked)"
+        ],
+        "cultivars": [],
+        "elevation_note": null,
+        "harvest_timing": "Leaves are cut in summer, from late July to early August, rather than in spring",
+        "maff_latest_year": null,
+        "maff_aracha_tonnes": null,
+        "maff_first_flush_tonnes": null,
+        "maff_plucked_area_ha": null,
+        "maff_cultivated_area_year": 2015,
+        "maff_cultivated_area_ha": 2,
+        "last_maff_note": "MAFF 2015 survey: 2 ha cultivated tea area; not separately tabulated in 2020 or 2025 aracha output tables.",
+        "svg_x": 374,
+        "svg_y": 366,
+        "source_urls": [
+          "https://ja.wikipedia.org/wiki/%E3%81%B0%E3%81%9F%E3%81%B0%E3%81%9F%E8%8C%B6",
+          "https://kotobank.jp/word/%E3%81%B0%E3%81%9F%E3%81%B0%E3%81%9F%E8%8C%B6-808828",
+          "https://www.info-toyama.com/attractions/102695",
+          "https://www.info-toyama.com/articles/kanako-batabatacha",
+          "https://www.jstage.jst.go.jp/article/bimi/18/2/18_62/_article/-char/en",
+          "https://www.driveplaza.com/trip/michinohosomichi/ver238/02.html",
+          "https://www.driveplaza.com/trip/michinohosomichi/ver238/03.html",
+          "https://www.driveplaza.com/trip/michinohosomichi/ver238/04.html",
+          "https://www.driveplaza.com/trip/michinohosomichi/ver238/05.html",
+          "https://iko-yo.net/facilities/11450",
+          "https://rurubu.jp/andmore/spot/80016242"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sanpin-cha-okinawa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.8056,
+          26.3344
+        ]
+      },
+      "properties": {
+        "slug": "sanpin-cha-okinawa",
+        "prefecture": "Okinawa",
+        "prefecture_ja": "沖縄",
+        "prefecture_display": "Okinawa (Sanpin-cha)",
+        "kanji_note": "沖縄県 · さんぴん茶・奥みどり",
+        "guide_label": "Sanpin-cha (Okinawa)",
+        "title": "Sanpin Tea: Caffeine in Okinawa’s Jasmine Tea",
+        "island": "Okinawa",
+        "region": "Ryukyu Islands",
+        "tea_hub": "Naha & Oku (Kunigami Village)",
+        "url": "https://www.prefecturestea.com/japanese-tea/sanpin-cha-okinawa",
+        "main_areas": "Oku, in Kunigami Village at the northern tip of Okinawa Island, harvests tea four times a year, from about late March to around August. The leaves are processed on the day they are picked.",
+        "signature_tea": "Sanpin-cha (Jasmine Tea) & Oku First-Flush Sencha",
+        "styles": [
+          "Sanpin-cha (jasmine tea)",
+          "Okumidori sencha (Yabukita)",
+          "Okumidori sencha (Yutakamidori)",
+          "Okumidori Inzatsu",
+          "Oku black tea"
+        ],
+        "cultivars": [
+          "Yabukita",
+          "Yutakamidori"
+        ],
+        "elevation_note": null,
+        "harvest_timing": "Oku's tea is promoted as Japan's earliest new-season tea. In 2025, first-flush picking began on April 4. Oku, in Kunigami Village at the northern tip of Okinawa Island, harvests tea four times a year, from about late March to around August. The leaves are processed on the day they are picked.",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 24,
+        "maff_first_flush_tonnes": 8,
+        "maff_plucked_area_ha": 15,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 24,
+        "last_maff_note": "MAFF 2020 survey: 24 t crude tea (aracha), 8 t first flush, 15 ha plucked; 24 ha cultivated area.",
+        "svg_x": 496,
+        "svg_y": 628,
+        "source_urls": [
+          "https://www.pokkasapporo-fb.jp/products/cha/jasmin-tea/WR69.html",
+          "https://www.pokkasapporo-fb.jp/products/cha/jasmin-tea/WR68.html",
+          "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=82002D9C6A164CDC8865DCCE5561E814",
+          "https://dict.revised.moe.edu.tw/dictView.jsp?ID=109740&la=1&powerMode=0",
+          "https://www.customs.go.jp/okinawa/07_tokei/tokyusyu/202405_sanpin-tea.pdf",
+          "https://ryukyushimpo.jp/news/entry-908423.html",
+          "https://ryukyushimpo.jp/news/region/entry-4148154.html",
+          "https://ryukyushimpo.jp/news/entry-1154360.html",
+          "https://ryukyushimpo.jp/prtimes/entry-3510657.html",
+          "https://ja.wikipedia.org/wiki/ジャスミン茶",
+          "https://oku-kyodoten.com/okumidori/",
+          "https://www.yuiyui-k.jp/goods/tea/",
+          "https://hedomisaki.com/2020/02/20/oku-cha/"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "murakami-tea-niigata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.48,
+          38.2236
+        ]
+      },
+      "properties": {
+        "slug": "murakami-tea-niigata",
+        "prefecture": "Niigata",
+        "prefecture_ja": "新潟",
+        "prefecture_display": "Niigata (Murakami tea)",
+        "kanji_note": "新潟県 · 村上茶・雪国紅茶",
+        "guide_label": "Murakami tea (Niigata)",
+        "title": "Murakami Tea: Niigata's Northern Limit Green Tea",
+        "island": "Honshu",
+        "region": "Hokuriku / Shinetsu",
+        "tea_hub": "Murakami City",
+        "url": "https://www.prefecturestea.com/japanese-tea/murakami-tea-niigata",
+        "main_areas": "Murakami City, northernmost Niigata Prefecture, on the Sea of Japan coast",
+        "signature_tea": "Northern-Limit Green Tea & Yukiguni Kocha",
+        "styles": [
+          "Murakami green tea",
+          "Nekase-cha / kuradashi-cha (rested tea)",
+          "Yukiguni Kocha (snow country black tea)"
+        ],
+        "cultivars": [],
+        "elevation_note": null,
+        "harvest_timing": null,
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 8,
+        "maff_first_flush_tonnes": 5,
+        "maff_plucked_area_ha": 13,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 22,
+        "last_maff_note": "MAFF 2020 survey: 8 t crude tea (aracha), 5 t first flush, 13 ha plucked; 22 ha cultivated area.",
+        "svg_x": 422,
+        "svg_y": 314,
+        "source_urls": [
+          "https://www.pref.niigata.lg.jp/sec/murakami_kikaku/1277247715429.html",
+          "https://www.pref.niigata.lg.jp/sec/murakami_kikaku/1330981274792.html",
+          "https://www.pref.niigata.lg.jp/sec/murakami_kikaku/1356749853168.html",
+          "https://www.city.murakami.lg.jp/uploaded/attachment/42950.pdf",
+          "https://media.jreast.co.jp/articles/3545",
+          "https://www.sake3.com/en/tea.html",
+          "https://www.bepal.net/?p=629404",
+          "https://japanesetea.sg/japanese-tea-pedia/murakami-cha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sashima-tea-ibaraki",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8886,
+          36.0467
+        ]
+      },
+      "properties": {
+        "slug": "sashima-tea-ibaraki",
+        "prefecture": "Ibaraki",
+        "prefecture_ja": "茨城",
+        "prefecture_display": "Ibaraki (Sashima tea)",
+        "kanji_note": "茨城県 · さしま茶",
+        "guide_label": "Sashima tea (Ibaraki)",
+        "title": "Sashima Tea: Ibaraki Green Tea With Early Export History",
+        "island": "Honshu",
+        "region": "Northern Kanto",
+        "tea_hub": "Sashima Plateau (Koga, Bando & Sakai)",
+        "url": "https://www.prefecturestea.com/japanese-tea/sashima-tea-ibaraki",
+        "main_areas": "Koga, Joso, Bando, Yachiyo and Sakai on the Sashima Plateau, western Ibaraki Prefecture. The Sashima Tea Association is based in Sakai",
+        "signature_tea": "Sashima Fukamushi Sencha & Hand-Rolled Temomi-cha",
+        "styles": [
+          "Fukamushi sencha (deep-steamed green tea)",
+          "Sencha",
+          "Temomi-cha (hand-rolled tea)",
+          "Wakoucha (Japanese black tea)"
+        ],
+        "cultivars": [],
+        "elevation_note": null,
+        "harvest_timing": "Ibaraki's prefectural food guide gives May and June as the season. Picking starts around mid-May, later than in regions further south",
+        "maff_latest_year": 2020,
+        "maff_aracha_tonnes": 260,
+        "maff_first_flush_tonnes": 109,
+        "maff_plucked_area_ha": 156,
+        "maff_cultivated_area_year": 2020,
+        "maff_cultivated_area_ha": 347,
+        "last_maff_note": "Ibaraki made 260 tonnes of crude tea (aracha) in MAFF's 2020 national survey, from 156 hectares of picked fields out of 347 hectares of tea. The first picking gave 109 tonnes",
+        "svg_x": 474,
+        "svg_y": 386,
+        "source_urls": [
+          "https://ibaraki-shokusai.net/assets/season/__syokusai_catalog/module/pdf/0033.pdf",
+          "https://www.city.ibaraki-koga.lg.jp/material/files/group/3/H28_kouhou_koga06-14.pdf",
+          "https://www.jetro.go.jp/biz/areareports/2026/512d1379296c064d.html",
+          "https://www.bunkajoho.pref.ibaraki.jp/wp-content/uploads/2018/10/senjin29.pdf",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+          "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+          "https://www.pref.ibaraki.jp/nourinsuisan/nishinourin/bannofu/keiei/documents/r8realtimesasimatyafureai.pdf",
+          "https://gjtea.org/japanese-tea-marathon/ibaraki/",
+          "https://matcha-jp.com/jp/10424"
+        ]
+      }
+    }
+  ]
+}

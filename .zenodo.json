@@ -1,0 +1,55 @@
+{
+  "title": "Japan Tea-Growing Regions Geographic Dataset (19 Prefectures): GeoJSON, CSV, JSON & Verified Harvest Calendar",
+  "upload_type": "dataset",
+  "description": "<p>Open geographic dataset mapping 19 verified Japanese tea-growing prefectures across Honshu, Kyushu, Shikoku, and Okinawa in RFC 7946 GeoJSON (<code>[longitude, latitude]</code>, WGS 84 / EPSG:4326), flat CSV, structured JSON, and a strictly source-backed seasonal harvest calendar CSV.</p><ul><li><strong>19 Tea-Growing Prefectures (<code>data/japan-tea-prefectures.geojson</code>, <code>.csv</code>, <code>.json</code>):</strong> Verified WGS 84 coordinates, English and Japanese prefecture names, island and subregion groupings, primary growing districts, signature tea styles, associated cultivars, latest MAFF Crop Statistics (2025 annual survey for 8 main prefectures; 2020 nationwide survey for 10 prefectures; 2015 cultivated area for Toyama), and row-level official source URLs.</li><li><strong>Verified Harvest Calendar (<code>data/shincha-harvest-calendar.csv</code>):</strong> 14 prefectures with explicit harvest timing documented in source records (11 spring first-flush <em>shincha</em> regions and 3 summer post-fermented tea regions), with zero interpolated or fabricated dates.</li><li><strong>Cartographic Visuals (Release v1.0.0):</strong> Publication-grade 2000×1400 editorial PNG map with Okinawa inset (<code>19-prefecture-japan-tea-map.png</code>) and 1-page printable US Letter vector atlas card PDF (<code>japan-tea-regions-atlas-card.pdf</code>).</li></ul><p>Includes a zero-dependency Python 3 validator (<code>scripts/validate_data.py</code>) enforcing RFC 7946 structure, Japan bounding-box checks, and 1:1 parity across all exports.</p>",
+  "creators": [
+    {
+      "name": "Carrabre, Alex",
+      "affiliation": "Prefectures Tea"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "geojson",
+    "japan",
+    "japanese-tea",
+    "open-data",
+    "gis",
+    "csv",
+    "matcha",
+    "geography",
+    "MAFF",
+    "WGS 84",
+    "shincha"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.prefecturestea.com/japanese-tea-map",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.prefecturestea.com/data/japanese-tea-production",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/carrabre/japan-tea-regions-geo-data",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/carrabre/japanese-tea-production-data",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Original Japanese government statistics (MAFF Crop Statistics via e-Stat) are published under Japan's Public Data License 1.0 (PDL 1.0), compatible with CC BY 4.0. Companion regional guides and production tables are maintained by Prefectures Tea."
+}
