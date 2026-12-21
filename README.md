@@ -167,3 +167,9 @@ This repository is part of the **Prefectures Tea** 7-repo open-data series (all 
 Carrabre, Alex (2026). Japan Tea-Growing Regions Geographic Dataset (19 Prefectures) (v1.0.0).
 Prefectures Tea. https://github.com/carrabre/japan-tea-regions-geo-data (CC-BY-4.0).
 ```
+
+---
+
+## Taste Single-Prefecture Japanese Tea
+
+Maintained by [Prefectures Tea](https://www.prefecturestea.com). Compare deep-steamed Fukuoka sencha and Miyazaki Nichinan-Midori side by side with our [Japanese Tea Samplers & Starter Kits](https://www.prefecturestea.com/japanese-tea-sampler) (standard US shipping included), or request café/restaurant trade pricing on our [Wholesale Japanese Green Tea](https://www.prefecturestea.com/wholesale) desk.
