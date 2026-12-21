@@ -13,6 +13,8 @@ Verified open geographic dataset mapping **19 Japanese tea-growing prefectures**
 - **Play the Daily Japan Tea Map Quiz (Guess Today's Mystery Tea Prefecture):** [prefecturestea.com/daily-japan-tea-map-quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz)
 - **Interactive Web Map & Embed:** [prefecturestea.com/japanese-tea-map](https://www.prefecturestea.com/japanese-tea-map) · [Zero-Tracking Embed Map](https://www.prefecturestea.com/embed/japan-tea-map)
 - **MAFF Production Explorer & Free Tea Tools:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production) · [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
+- **Regions Hub (19 Prefectures by Region, Cultivars & Harvest Timing):** [prefecturestea.com/japanese-tea-regions](https://www.prefecturestea.com/japanese-tea-regions)
+- **Visiting Uji, Shizuoka or Yame:** [prefecturestea.com/japan-tea-travel-guide](https://www.prefecturestea.com/japan-tea-travel-guide)
 
 ---
 
