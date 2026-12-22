@@ -139,7 +139,7 @@ python3 scripts/validate_data.py
 
 ## Companion Open-Data Repositories & Live Tools (`CC-BY-4.0` Suite)
 
-This repository is part of the **Prefectures Tea** 7-repo open-data series (all licensed `CC-BY-4.0`):
+This repository is part of the **Prefectures Tea** 9-repo open-data & tools suite (8 `CC-BY-4.0` datasets + `MIT` MCP server):
 
 - **Daily Japan Tea Map Quiz (Guess Today's Mystery Tea Prefecture):** [prefecturestea.com/daily-japan-tea-map-quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz)
 - **Interactive Japanese Tea Map & Zero-Tracking Embed:** [prefecturestea.com/japanese-tea-map](https://www.prefecturestea.com/japanese-tea-map) · [prefecturestea.com/embed/japan-tea-map](https://www.prefecturestea.com/embed/japan-tea-map)
@@ -156,13 +156,18 @@ This repository is part of the **Prefectures Tea** 7-repo open-data series (all 
 | **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
 | **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
 | **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) · [Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) |
+| **[`carrabre/japanese-green-tea-cafe-operations-kit`](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit)** | Café & restaurant sencha lb/kg yields, 1–5 gal cold-brew batches, cost-per-cup CSV/JSON & US FDA compliance (`CC-BY-4.0`) | [Wholesale Hub](https://www.prefecturestea.com/wholesale) · [Embed Calculator](https://www.prefecturestea.com/embed/wholesale-calculator) |
+| **[`carrabre/prefectures-tea-mcp`](https://github.com/carrabre/prefectures-tea-mcp)** | Free zero-key MCP server, CLI & Agent Skill for caffeine half-life, brewing, kanji & MAFF stats (`MIT`) | [All Tools & Embeds](https://www.prefecturestea.com/japanese-tea-tools) · [`llms.txt`](https://www.prefecturestea.com/llms.txt) |
+
+**Free Printables & Machine-Readable Index on Prefectures Tea:** [Printable Tea Charts](https://www.prefecturestea.com/printable-tea-charts) · [Printable Japan Maps](https://www.prefecturestea.com/printable-japan-map) · [Seamless Japanese Patterns](https://www.prefecturestea.com/japanese-patterns) · [All Interactive Tools](https://www.prefecturestea.com/japanese-tea-tools) · [MAFF Open Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [`llms.txt`](https://www.prefecturestea.com/llms.txt) · [`ai-catalog.json`](https://www.prefecturestea.com/.well-known/ai-catalog.json)
+
 ---
 
 ## Sources, Attribution & License
 
 - **License:** Creative Commons Attribution 4.0 International ([`CC-BY-4.0`](LICENSE)).
 - **Source Data Attribution:** Original Japanese government crop statistics (MAFF Crop Statistics via e-Stat) are published under [Japan's Public Data License 1.0 (PDL 1.0)](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0), compatible with `CC-BY-4.0`. Regional style surveys and prefectural agricultural notices are credited in [`NOTICE`](NOTICE) and in per-prefecture `source_urls` inside `data/japan-tea-prefectures.geojson` and `data/japan-tea-prefectures.json`.
-- **Citation:** See [`.zenodo.json`](.zenodo.json) for Zenodo archive metadata.
+- **Citation & Package Metadata:** See [`CITATION.cff`](CITATION.cff), [`datapackage.json`](datapackage.json), and [`.zenodo.json`](.zenodo.json).
 
 ```text
 Carrabre, Alex (2026). Japan Tea-Growing Regions Geographic Dataset (19 Prefectures) (v1.0.0).

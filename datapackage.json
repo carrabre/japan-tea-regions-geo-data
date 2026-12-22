@@ -1,0 +1,55 @@
+{
+  "profile": "tabular-data-package",
+  "name": "japan-tea-regions-geo-data",
+  "title": "Japan Tea-Growing Regions Geographic Dataset (19 Prefectures) & Harvest Calendar",
+  "description": "RFC 7946 GeoJSON, CSV, and JSON coordinates and MAFF production metadata for Japan's 19 tea-growing prefectures plus a 14-prefecture source-backed Shincha harvest calendar.",
+  "homepage": "https://www.prefecturestea.com/japanese-tea-map",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MAFF Crop Statistics (作物統計) via e-Stat",
+      "path": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/index.html"
+    },
+    {
+      "title": "Prefectures Tea Interactive Japanese Tea Map",
+      "path": "https://www.prefecturestea.com/japanese-tea-map"
+    }
+  ],
+  "resources": [
+    {
+      "name": "japan-tea-prefectures-geojson",
+      "path": "data/japan-tea-prefectures.geojson",
+      "title": "19 Japanese tea-growing prefectures in RFC 7946 GeoJSON (WGS 84 / EPSG:4326)",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "japan-tea-prefectures-csv",
+      "path": "data/japan-tea-prefectures.csv",
+      "title": "19 Japanese tea-growing prefectures tabular CSV with coordinates and MAFF output",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japan-tea-prefectures-json",
+      "path": "data/japan-tea-prefectures.json",
+      "title": "19 Japanese tea-growing prefectures structured JSON with source URLs",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "shincha-harvest-calendar-csv",
+      "path": "data/shincha-harvest-calendar.csv",
+      "title": "Source-backed spring shincha and summer tea harvest calendar (14 prefectures)",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

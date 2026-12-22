@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Japan Tea-Growing Regions Geographic Dataset (19 Prefectures) & Harvest Calendar"
+message: "If you use this 19-prefecture Japanese tea GeoJSON, CSV/JSON dataset, or Shincha harvest calendar, please cite Prefectures Tea and MAFF Crop Statistics."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/japan-tea-regions-geo-data"
+url: "https://www.prefecturestea.com/japanese-tea-map"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+keywords:
+  - geojson
+  - japan
+  - japanese-tea
+  - geography
+  - gis
+  - prefectures
+  - shincha
+  - maff
+  - open-data
